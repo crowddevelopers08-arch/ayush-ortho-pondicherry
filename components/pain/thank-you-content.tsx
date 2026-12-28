@@ -25,6 +25,15 @@ export default function ThankYouContent() {
     }
   }, []);
 
+  useEffect(() => {
+    // Google Ads: Generic Form conversion
+    (window as any).gtag?.("event", "conversion", {
+      send_to: "AW-18044684782/FxDpCIOD8NYdEO6TsJxD",
+      value: 1.0,
+      currency: "INR",
+    });
+  }, []);
+
   const paid = Boolean(booking?.paymentId);
 
   return (

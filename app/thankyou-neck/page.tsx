@@ -21,6 +21,13 @@ const ThankYouPageknee: React.FC = () => {
         'value': 1.0,
         'currency': 'INR'
       });
+
+      // Neck & Shoulder Form conversion
+      (window as any).gtag('event', 'conversion', {
+        'send_to': 'AW-18044684782/i4ZuCIfR7dYdEO6TsJxD',
+        'value': 1.0,
+        'currency': 'INR'
+      });
     }
   }, []);
 

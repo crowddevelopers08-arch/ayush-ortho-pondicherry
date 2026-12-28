@@ -12,6 +12,13 @@ const ThankYouPageknee: React.FC = () => {
       (window as any).gtag('event', 'conversion', {
         'send_to': 'AW-18044684782/hcWvCLWHsJccEO6TsJxD'
       });
+
+      // Knee Pain Form conversion
+      (window as any).gtag('event', 'conversion', {
+        'send_to': 'AW-18044684782/QT_HCJ_l5tYdEO6TsJxD',
+        'value': 1.0,
+        'currency': 'INR'
+      });
     }
   }, []);
 
