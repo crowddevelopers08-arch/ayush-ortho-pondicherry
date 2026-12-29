@@ -1,8 +1,18 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect } from "react";
 
 export default function ThankScanning() {
+  useEffect(() => {
+    // Google Ads: Generic Form conversion
+    (window as any).gtag?.("event", "conversion", {
+      send_to: "AW-18044684782/FxDpCIOD8NYdEO6TsJxD",
+      value: 1.0,
+      currency: "INR",
+    });
+  }, []);
+
   return (
     <div className="flex flex-col bg-white" style={{ fontFamily: "'Outfit', sans-serif" }}>
       {/* Navbar */}
@@ -65,15 +75,6 @@ export default function ThankScanning() {
           <p className="text-gray-500 text-sm mb-3">Need immediate help? Call us directly</p>
           <a
             href="tel:+919150900387"
-            onClick={() => {
-              if (typeof gtag !== "undefined") {
-                gtag("event", "conversion", {
-                  send_to: "AW-18044684782/BcjICPSr75YcEO6TsJxD",
-                  value: 1.0,
-                  currency: "INR",
-                });
-              }
-            }}
             className="inline-flex items-center gap-2 bg-[#e13e20] hover:bg-[#c1341a] text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-full transition-colors shadow-md"
           >
             <svg
@@ -95,27 +96,6 @@ export default function ThankScanning() {
         </div>
       </main>
 
-      {/* Conversion tracking script */}
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `
-            function gtag_report_conversion(url) {
-              var callback = function () {
-                if (typeof(url) != 'undefined') {
-                  window.location = url;
-                }
-              };
-              gtag('event', 'conversion', {
-                'send_to': 'AW-18044684782/BcjICPSr75YcEO6TsJxD',
-                'value': 1.0,
-                'currency': 'INR',
-                'event_callback': callback
-              });
-              return false;
-            }
-          `,
-        }}
-      />
     </div>
   );
 }

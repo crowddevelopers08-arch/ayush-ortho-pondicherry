@@ -7,13 +7,8 @@ import { Thankheader } from "@/components/thankheader";
 
 const ThankYouPageknee: React.FC = () => {
   useEffect(() => {
-    // Google Ads conversion tracking for Knee Treatment
+    // Google Ads: Knee Pain Form conversion
     if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag('event', 'conversion', {
-        'send_to': 'AW-18044684782/hcWvCLWHsJccEO6TsJxD'
-      });
-
-      // Knee Pain Form conversion
       (window as any).gtag('event', 'conversion', {
         'send_to': 'AW-18044684782/QT_HCJ_l5tYdEO6TsJxD',
         'value': 1.0,
